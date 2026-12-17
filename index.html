@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy policy for Orseno, the offline-first habit tracker.">
+  <meta name="theme-color" content="#141110">
+  <title>Privacy Policy · Orseno</title>
+  <style>
+    :root {
+      --bg: #141110;
+      --surface: #1f1a17;
+      --border: #332b26;
+      --text: #f5efe9;
+      --muted: #a89c92;
+      --accent: #ff6b35;
+      --gold: #ffc24b;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 56px 24px 80px; }
+    header.hero { display: flex; align-items: center; gap: 16px; margin-bottom: 8px; }
+    .mark {
+      width: 56px; height: 56px; flex: 0 0 56px;
+      border-radius: 16px; background: var(--accent);
+      display: grid; place-items: center;
+    }
+    .mark svg { width: 30px; height: 30px; }
+    .brand { font-size: 14px; letter-spacing: 3px; font-weight: 800; color: var(--accent); text-transform: uppercase; margin: 0; }
+    h1 { font-size: clamp(30px, 6vw, 44px); line-height: 1.12; letter-spacing: -0.6px; margin: 6px 0 0; }
+    .updated { color: var(--muted); font-size: 13px; margin: 14px 0 0; }
+    .lede { color: var(--muted); font-size: 17px; margin: 22px 0 0; max-width: 60ch; }
+    nav.toc { margin: 32px 0 8px; display: flex; flex-wrap: wrap; gap: 8px; }
+    nav.toc a {
+      color: var(--text); text-decoration: none; font-size: 13px;
+      border: 1px solid var(--border); border-radius: 999px; padding: 6px 12px;
+      background: var(--surface);
+    }
+    nav.toc a:hover { border-color: var(--accent); color: var(--accent); }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px 26px;
+      margin-top: 16px;
+    }
+    h2 { font-size: 20px; letter-spacing: -0.2px; margin: 0 0 10px; }
+    p { margin: 10px 0 0; }
+    ul { margin: 10px 0 0; padding-left: 22px; }
+    li { margin: 6px 0; }
+    a { color: var(--accent); }
+    strong { color: var(--text); }
+    .muted { color: var(--muted); }
+    table { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 14px; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { color: var(--muted); font-weight: 700; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; }
+    tr:last-child td { border-bottom: none; }
+    .pill { color: var(--gold); font-weight: 700; }
+    footer { margin-top: 40px; color: var(--muted); font-size: 13px; text-align: center; }
+    footer .flame { color: var(--accent); }
+    @media (max-width: 480px) {
+      .wrap { padding: 36px 16px 56px; }
+      section { padding: 20px 18px; border-radius: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none">
+          <path d="M12 3c1 4-3 5-3 9a3 3 0 0 0 6 0c0-2-1-3-1-5 3 2 5 4 5 8a6 6 0 0 1-12 0c0-5 4-7 5-12Z" fill="#1A0F0A"/>
+        </svg>
+      </div>
+      <div>
+        <p class="brand">Orseno</p>
+        <h1>Privacy Policy</h1>
+      </div>
+    </header>
+
+    <p class="updated">Last updated: December 17, 2026</p>
+
+    <p class="lede">
+      Orseno is an offline-first habit tracker. Your habits live on your device,
+      not on our servers. This page explains exactly what the app stores, what it
+      never collects, and the choices you have.
+    </p>
+
+    <nav class="toc" aria-label="Sections">
+      <a href="#summary">Summary</a>
+      <a href="#data">Data on your device</a>
+      <a href="#collect">What we don't collect</a>
+      <a href="#purchases">Purchases</a>
+      <a href="#notifications">Notifications</a>
+      <a href="#backup">Export &amp; import</a>
+      <a href="#retention">Retention &amp; deletion</a>
+      <a href="#children">Children</a>
+      <a href="#changes">Changes</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="summary">
+      <h2>The short version</h2>
+      <ul>
+        <li><strong>No account.</strong> Orseno does not ask for your name, email or login.</li>
+        <li><strong>No tracking.</strong> No analytics, no advertising, no crash reporting, no profiling.</li>
+        <li><strong>No cloud.</strong> Habits and history stay in the app's private storage on your device.</li>
+        <li><strong>Payments</strong> are handled entirely by Google Play. We never see your card details.</li>
+      </ul>
+    </section>
+
+    <section id="data">
+      <h2>Data stored on your device</h2>
+      <p>Orseno keeps the following in your device's private app storage so it can work offline:</p>
+      <table>
+        <thead><tr><th>Stored</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>Habit names, emoji, colors and schedules</td><td>To show and edit your habits</td></tr>
+          <tr><td>Completion history (dates you checked in)</td><td>To calculate streaks, charts and the weekly report</td></tr>
+          <tr><td>Reminder times</td><td>To schedule local notifications you asked for</td></tr>
+          <tr><td>App settings (theme, language, reminders)</td><td>To remember your preferences</td></tr>
+          <tr><td>A local record of your Pro status</td><td>To unlock Pro features on this device</td></tr>
+        </tbody>
+      </table>
+      <p class="muted">
+        This data is readable only by the Orseno app on your device. It is not transmitted anywhere by the app.
+      </p>
+    </section>
+
+    <section id="collect">
+      <h2>What we don't collect</h2>
+      <p>Orseno does not collect, transmit or sell:</p>
+      <ul>
+        <li>Personal identifiers (name, email, phone number, account IDs)</li>
+        <li>Location, contacts, calendar, camera, or microphone data</li>
+        <li>Advertising IDs or behavioral analytics</li>
+        <li>Crash reports or usage telemetry</li>
+        <li>Your habits or completion history on any server</li>
+      </ul>
+      <p>The app requests only what it needs: notification permission (optional, for reminders) and the ability to re-schedule reminders after a device reboot.</p>
+    </section>
+
+    <section id="purchases">
+      <h2>Purchases and subscriptions</h2>
+      <p>
+        Orseno Pro (monthly subscription, yearly subscription, or one-time lifetime purchase)
+        is billed through <strong>Google Play Billing</strong>. Google processes the payment and
+        manages renewals; the app only receives the result ("purchased", "restored", etc.) and
+        stores your Pro status locally.
+      </p>
+      <p>
+        We do not receive or store your payment method, billing address, or full purchase
+        details. Google's handling of that data is covered by
+        <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>.
+        You can manage or cancel subscriptions in the Google Play app under
+        <em>Payments &amp; subscriptions → Subscriptions</em>.
+      </p>
+    </section>
+
+    <section id="notifications">
+      <h2>Notifications</h2>
+      <p>
+        Habit reminders are local notifications scheduled on your device. They are not sent from
+        a server, and their text is generated on-device. You can turn reminders off in the app or
+        revoke notification permission in Android settings at any time.
+      </p>
+    </section>
+
+    <section id="backup">
+      <h2>Export and import</h2>
+      <p>
+        The app can export your habits as a JSON backup, and import one back. This only happens
+        when you explicitly choose it: the exported text is shown to you (and copied to your
+        clipboard only if you tap Copy). Where you store or share that backup is up to you.
+      </p>
+    </section>
+
+    <section id="retention">
+      <h2>Retention and deletion</h2>
+      <p>
+        Your data stays on your device until you remove it. There is nothing stored on a server to
+        delete. To erase everything:
+      </p>
+      <ul>
+        <li>Use <strong>Reset all data</strong> in the app's Settings, or</li>
+        <li>Uninstall Orseno, or clear its storage in Android settings.</li>
+      </ul>
+      <p class="muted">Entitlement questions about a past purchase can still be handled through Google Play.</p>
+    </section>
+
+    <section id="children">
+      <h2>Children</h2>
+      <p>
+        Orseno is a general-purpose productivity app and is not directed at children under 13.
+        We do not knowingly collect information from anyone, including children.
+      </p>
+    </section>
+
+    <section id="changes">
+      <h2>Changes to this policy</h2>
+      <p>
+        If the app's data handling changes, this page will be updated before the change ships,
+        and the "last updated" date above will change. Significant changes will also be described
+        in the app's release notes.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>
+        Questions about privacy in Orseno? Email
+        <a href="mailto:hakemporges@gmail.com">hakemporges@gmail.com</a>.
+      </p>
+    </section>
+
+    <footer>
+      <span class="flame" aria-hidden="true">▲</span> © 2026 Orseno · This policy applies to the Orseno Android app.
+    </footer>
+  </div>
+</body>
+</html>
