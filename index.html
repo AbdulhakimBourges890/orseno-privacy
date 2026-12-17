@@ -96,6 +96,7 @@
     <nav class="toc" aria-label="Sections">
       <a href="#summary">Summary</a>
       <a href="#data">Data on your device</a>
+      <a href="#osbackup">Android backup</a>
       <a href="#collect">What we don't collect</a>
       <a href="#purchases">Purchases</a>
       <a href="#notifications">Notifications</a>
@@ -111,7 +112,7 @@
       <ul>
         <li><strong>No account.</strong> Orseno does not ask for your name, email or login.</li>
         <li><strong>No tracking.</strong> No analytics, no advertising, no crash reporting, no profiling.</li>
-        <li><strong>No cloud.</strong> Habits and history stay in the app's private storage on your device.</li>
+        <li><strong>No cloud sync.</strong> Orseno has no servers and never uploads your habits. Android may still back up app data to your Google account if backup is enabled on your device.</li>
         <li><strong>Payments</strong> are handled entirely by Google Play. We never see your card details.</li>
       </ul>
     </section>
@@ -130,7 +131,21 @@
         </tbody>
       </table>
       <p class="muted">
-        This data is readable only by the Orseno app on your device. It is not transmitted anywhere by the app.
+        The app itself does not transmit this data anywhere. It is stored in the app's private
+        storage. If Android backup is enabled on your device, the operating system (not Orseno)
+        may copy app data to your Google account or transfer it to a new device when you restore
+        a backup.
+      </p>
+    </section>
+
+    <section id="osbackup">
+      <h2>Android backup</h2>
+      <p>
+        Orseno does not operate any cloud service. However, Android itself may back up app data
+        (including your habits, settings and local Pro status) to your Google account when backup
+        is enabled in your device settings, and may transfer it to a new device. That backup is
+        controlled by you and by Google, not by Orseno. You can manage or disable it in
+        <em>Android Settings → System → Backup</em>.
       </p>
     </section>
 
@@ -152,12 +167,14 @@
       <p>
         Orseno Pro (monthly subscription, yearly subscription, or one-time lifetime purchase)
         is billed through <strong>Google Play Billing</strong>. Google processes the payment and
-        manages renewals; the app only receives the result ("purchased", "restored", etc.) and
-        stores your Pro status locally.
+        manages renewals. The app receives the purchase information it needs to confirm and
+        restore your purchase (such as the product ID and purchase token), keeps it only in
+        memory, and saves just your Pro status locally. Purchase tokens and receipts are not
+        sent to any Orseno server.
       </p>
       <p>
-        We do not receive or store your payment method, billing address, or full purchase
-        details. Google's handling of that data is covered by
+        We never receive your payment card details or billing address; Google handles those.
+        Google's handling of that data is covered by
         <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>.
         You can manage or cancel subscriptions in the Google Play app under
         <em>Payments &amp; subscriptions → Subscriptions</em>.
@@ -177,22 +194,34 @@
       <h2>Export and import</h2>
       <p>
         The app can export your habits as a JSON backup, and import one back. This only happens
-        when you explicitly choose it: the exported text is shown to you (and copied to your
-        clipboard only if you tap Copy). Where you store or share that backup is up to you.
+        when you explicitly choose it: the exported text is shown to you, and copied to your
+        clipboard only if you tap Copy. Where you store or share that backup is up to you.
+      </p>
+      <p class="muted">
+        Clipboard content can remain available to the operating system and to other apps (for
+        example, a keyboard) until it is replaced or cleared, depending on your Android version.
       </p>
     </section>
 
     <section id="retention">
       <h2>Retention and deletion</h2>
       <p>
-        Your data stays on your device until you remove it. There is nothing stored on a server to
-        delete. To erase everything:
+        Your data stays on your device until you remove it. There is nothing stored on an Orseno
+        server to delete. To erase everything:
       </p>
       <ul>
-        <li>Use <strong>Reset all data</strong> in the app's Settings, or</li>
-        <li>Uninstall Orseno, or clear its storage in Android settings.</li>
+        <li><strong>Reset all data</strong> in the app's Settings deletes your habits and
+          completion history and resets your preferences (theme, language, reminders). It does
+          <strong>not</strong> cancel or delete your Google Play purchases or subscriptions -
+          your Pro entitlement is kept.</li>
+        <li>Uninstall Orseno, or clear its storage in Android settings, to remove all local app
+          data.</li>
       </ul>
-      <p class="muted">Entitlement questions about a past purchase can still be handled through Google Play.</p>
+      <p class="muted">
+        If Android backup is enabled, eligible app data may be restored on reinstall or on a new
+        device. Entitlement questions about a past purchase can still be handled through Google
+        Play.
+      </p>
     </section>
 
     <section id="children">
